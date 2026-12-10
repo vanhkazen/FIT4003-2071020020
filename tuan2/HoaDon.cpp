@@ -9,14 +9,13 @@ int main()
     int q;
     double p, S, VAT, T;
 
-    cout << "Nhập số lượng q (1...100): ";
+    cout << "Nhập số lượng q (1..100): ";
     cin >> q;
-
-    cout << "Nhập đơn giá p: ";
+    cout << "Nhập đơn giá p (>= 0): ";
     cin >> p;
 
     S = q * p;
-    VAT = S * THUE_VAT;
+    VAT = THUE_VAT * S;
     T = S + VAT;
 
     cout << fixed << setprecision(2);
